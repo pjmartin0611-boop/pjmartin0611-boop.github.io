@@ -53,7 +53,6 @@ pjmartin0611-boop.github.io/
 
 - Wireframes: `wireframes/low_fidelity.jpg` and `wireframes/high_fidelity.jpg`
 - Performance report: `documentation/performance_report.pdf`
-- Usability testing report: `documentation/usability_testing.pdf`
 
 ## Author
 
